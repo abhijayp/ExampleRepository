@@ -1,2 +1,4 @@
 # ExampleRepository
-Example Code
+
+
+This is just an exampel for git usage
